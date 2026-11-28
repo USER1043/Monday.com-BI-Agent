@@ -58,3 +58,6 @@ htmlcov/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Local reference summaries (not for commit)
+*_SUMMARY.md
